@@ -1,1 +1,0 @@
-Um quiz em js.
